@@ -35,7 +35,7 @@ I started my contribution to sympy from February-2016. I have listed below all t
 
 **[closed]** : [#10772](https://github.com/sympy/sympy/pull/10772). This is a fix for issue [#10719](https://github.com/sympy/sympy/issues/10719). But there is another pull request for the same issue which unfortunately I didn’t find. So closed the request.
 
-**[closed]** : [#10767](https://github.com/sympy/sympy/pull/10767). I thought there should be a property for matrix to check whether it is empty or not. So I added a properrt `is_empty()` for Matrices module. But after a clear discussion with the experienced I came to learn that it would be redundant to have such property when there is `If container:` way to check whether a container is empty or not. So this request is closed.
+**[closed]** : [#10767](https://github.com/sympy/sympy/pull/10767). I thought there should be a property for matrix to check whether it is empty or not. So I added a property `is_empty()` for Matrices module. But after a clear discussion with the experienced I came to learn that it would be redundant to have such property when there is `If container:` way to check whether a container is empty or not. So this request is closed.
 
 
 ##Issues Reported
