@@ -1,4 +1,4 @@
-                                                       
+1.                                                        
 
 # ABOUT ME 
 ## UserName and Contact Information:   
@@ -14,7 +14,7 @@
 **Github user name**             :     aravindkanna  
 
 ## Personal Background:
- *I am Aravind Reddy Ayuluri, a third year undergraduate student at IIIT-Hyderabad. I am pursuing my degree in Computer Science Engineering.  
+I am Aravind Reddy Ayuluri, a third year undergraduate student at IIIT-Hyderabad. I am pursuing my degree in Computer Science Engineering.  
 
 Currently I am working on Ubuntu 15.10 but by the time of start of program I will shift to Ubuntu 16.04 LTS. I use Sublime Text-2 as my primary editor to work as it is flexible to use on any OS with same features and yeah it has some nice features like Multiple Selections.   
 
