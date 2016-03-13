@@ -3,11 +3,15 @@
 # ABOUT ME 
 ## UserName and Contact Information:   
 
-Name                          :     Aravind Reddy Ayuluri  
-University                    :     International Institute of Information Technology  
-Email                         :     aravindreddy255@gmail.com  
-IRC handle                    :     kanna at freenode.net  
-Github user name              :     aravindkanna  
+**Name**                          :     Aravind Reddy Ayuluri  
+  
+**University**                    :     International Institute of Information Technology   
+ 
+**Email**                         :     aravindreddy255@gmail.com   
+ 
+**IRC handle**                    :     kanna at freenode.net   
+ 
+**Github user name **             :     aravindkanna  
 
 ## Personal Background:
  I am Aravind Reddy Ayuluri, a third year undergraduate student at IIIT-Hyderabad. I am pursuing my degree in Computer Science Engineering. Currently I am working on Ubuntu 15.10 but by the time of start of program I will shift to Ubuntu 16.04 LTS. I use Sublime Text-2 as my primary editor to work as it is flexible to use on any OS with same features and yeah it has some nice features like Multiple Selections. I am proficient in C++ and Python. I like Python because it takes less time to develop though slower than C++. I made a Mini-Sql-Engine using Python which queries database and displays the output in standard format used by SQL. I made two games as well in Python. 
