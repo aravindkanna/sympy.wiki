@@ -27,11 +27,11 @@ I started my contribution to sympy from February-2016. I have listed below all t
 ## Pull Requests
 **[unmerged]** : [#10815](https://github.com/sympy/sympy/pull/10815). Previously there is no rebuild of a matrix from an Empty Matrix. This fix can do it successfully. Also it is a fix to the issue [#10770](https://github.com/sympy/sympy/issues/10770).
 
-**[unmerged]** : [#10812](https://github.com/sympy/sympy/pull/10812). Previously berkowitz() function used to return an IndexError for Empty Matrix. Now it will return a tuple (1,).
+**[unmerged]** : [#10812](https://github.com/sympy/sympy/pull/10812). Previously `berkowitz()` function used to return an `IndexError` for Empty Matrix. Now it will return a tuple `(1,)`.
 
-**[unmerged]** : [#10786](https://github.com/sympy/sympy/pull/10786). This fix modifies functions like berkowitz_eigenvals(), berkowitz_eigenvects() and berkowitz_minors(). Previously they used to raise an error when applied for an Empty Matrix. Now they will return an empty dictionary, an empty list and an empty tuple respectively. 
+**[unmerged]** : [#10786](https://github.com/sympy/sympy/pull/10786). This fix modifies functions like `berkowitz_eigenvals()`, `berkowitz_eigenvects()` and `berkowitz_minors()`. Previously they used to raise an error when applied for an Empty Matrix. Now they will return an empty dictionary, an empty list and an empty tuple respectively. 
 
-**[merged]** : [#10783](https://github.com/sympy/sympy/pull/10783). This fix modifies the function condition_number(). It returns a rational number formed with numerator and denominator as maximum and minimum values respectively of the tuple which is returned when function singular_values() is called. For an empty matrix singular_values() returns an empty tuple. So this raises the error. But by standard norms this should return 1 for an empty matrix. The issue [#10782](https://github.com/sympy/sympy/issues/10782)  is solved as part of this fix. 
+**[merged]** : [#10783](https://github.com/sympy/sympy/pull/10783). This fix modifies the function condition_number(). It returns a rational number formed with numerator and denominator as maximum and minimum values respectively of the tuple which is returned when function `singular_values()` is called. For an empty matrix `singular_values()` returns an empty tuple. So this raises the error. But by standard norms this should return `1` for an empty matrix. The issue [#10782](https://github.com/sympy/sympy/issues/10782)  is solved as part of this fix. 
 
 **[closed]** : [#10772](https://github.com/sympy/sympy/pull/10772). This is a fix for issue [#10719](https://github.com/sympy/sympy/issues/10719). But there is another pull request for the same issue which unfortunately I didn’t find. So closed the request.
 
