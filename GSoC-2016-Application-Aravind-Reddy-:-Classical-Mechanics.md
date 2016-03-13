@@ -9,7 +9,7 @@
  
 **Email**                         :     aravindreddy255@gmail.com   
  
-**IRC handle**                    :     kanna at freenode.net   
+**IRC handle**                    :     leokanna at freenode.net   
  
 **Github user name**             :     aravindkanna  
 
@@ -55,6 +55,8 @@ Understanding of the problem
 Why this?
 
 # Tentative Shedule
-Clearly specify the main 
+Clearly specify the main time division
+
+
 
 
