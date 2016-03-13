@@ -18,7 +18,7 @@
 
 # CONTRIBUTIONS TO SYMPY
 
-I started contribution to sympy from February-2016. I have listed below all the merged and unmerged contributions in the order latest first.
+I started my contribution to sympy from February-2016. I have listed below all the merged and unmerged contributions in the order latest first.
 
 ## Pull Requests
 **[unmerged]** : [#10815](https://github.com/sympy/sympy/pull/10815). Previously there is no rebuild of a matrix from an Empty Matrix. This fix can do it successfully. Also it is a fix to the issue [#10770](https://github.com/sympy/sympy/issues/10770).
