@@ -57,6 +57,14 @@ TODO
 
 ## Problem Statement 
 Understanding of the problem
+
+For the project, I would like to specify how it is right now? What are the disadvantages? What the project does? What are the advantages this project provides to sympy?
+
+Equations of Motion are the roots of Classical Physics as they describe a complete physical system using some dynamic variables. Right now sympy is using two standard classes to find Equations of Motion `KanesMethod` which uses Kane's method and `LagrangesMethod` which uses Euler-Lagrange methods of finding Equations of Motion. It is calculating Equations of Motion for some standard problems of which I have taken N-Link Pendulum Problem for profiling the currently existing codebase.
+
+These classes are taking more time to compute EOM when the degrees of freedom is high. A clear profiling can explain this in detail which I have done below[TODO]. This project is intended to add a new method of finding EOM, **Newton-Euler Method** , with a class name `NewtonEulerMethod`. Now it is better if we generalize the EOM generation classes as it will help in future, in adding more methods to compute EOM easily.
+
+Also this project intends to speed up the existing methods. 
 ## Motivation
 Why this?
 
