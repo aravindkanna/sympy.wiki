@@ -1,5 +1,3 @@
-1.                                                        
-
 # ABOUT ME 
 ## UserName and Contact Information:   
 
