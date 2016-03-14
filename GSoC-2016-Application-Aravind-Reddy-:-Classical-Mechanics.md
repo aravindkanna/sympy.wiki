@@ -54,21 +54,24 @@ I liked Sympy because of its idea of providing better libraries so as to make it
 TODO
 
 ## Problem Statement 
-Understanding of the problem
 
 For the project, I would like to specify how it is right now? What are the disadvantages? What the project does? What are the advantages this project provides to sympy?
 
-Equations of Motion are the roots of Classical Physics as they describe a complete physical system using some dynamic variables. Right now sympy is using two standard classes to generate Equations of Motion. They are `KanesMethod` which uses Kane's method and `LagrangesMethod` which uses Euler-Lagrange methods of generating Equations of Motion. It is calculating Equations of Motion for some standard problems of which I have taken N-Link Pendulum Problem for profiling the currently existing codebase.
+Equations of Motion are the roots of Classical Physics as they describe a complete physical system using dynamic variables. Right now sympy is using two standard classes to generate Equations of Motion. They are class `KanesMethod` which uses Kane's method and class `LagrangesMethod` which uses Euler-Lagrange methods of generating Equations of Motion. It is calculating Equations of Motion for some standard problems of which I have taken N-Link Pendulum Problem for profiling the currently existing codebase. 
 
-These classes are taking more time to compute EOM when the degrees of freedom is high. A clear profiling can explain this in detail which I have done below[TODO]. This project is intended to add a new method of finding EOM, **Newton-Euler Method** , with a class name `NewtonEulerMethod`. Now it is better if we generalize the EOM generation classes as it will help in future, in adding more methods to compute EOM easily.
+As mentioned in the ideas page the time taken to generate EOM increases drastically with increase in degrees of freedom. A clear profiling can explain this in detail which I have done below[TODO]. This project is intended to add a new method(a new class in programming perspective) of finding EOM, **Newton-Euler Method** , with a class name `NewtonEulerMethod`. Now it is better if we generalize the EOM generation classes by creating an abstract base class as it will help in future, in adding more methods to compute EOM easily. Also this project intends to speed up the existing methods(`KanesMethod` and `LagrangesMethod`). 
 
-Also this project intends to speed up the existing methods. 
+The final output from this project would be like this. There will be a generalized class `EOMMethod` and 3 subclasses `KanesMethod`, `LagrangesMethod` and `NewtonEulerMethod` which inherit the main class `EOMMethod`. The advantage lies there that we can now add many methods of our choice just by inheriting the main class. 
 ## Motivation
-Why this?
+The main motivation behind this is it develops 
 
 # Tentative Shedule
 Clearly specify the main time division
 
+
+#References
+
+<https://en.wikipedia.org/wiki/Newton%E2%80%93Euler_equations>
 
 
 
