@@ -68,17 +68,20 @@ The main motivation behind this is it gives me a large Object Oriented Programmi
 # Tentative Shedule
 I would like to divide the complete project into different phases. 
 
-**Community Bonding Period:**  April 22nd - May 22nd
+###Community Bonding Period:   
+**April 22nd - May 22nd**   
 My semester will end on May 6th. From May 9th, Monday, I will be starting the project. I will be getting a clear knowledge of `KanesMethod` and `LagrangesMethod` classes. 10 - 15 hrs will be spent on understanding each class. This includes analyzing the arguments they take, analyzing the output by changing the inputs. Also I will try to understand the recursive algorithms proposed by Roy Featherstone. This initial period is totally dedicated to this work as this will boost my work and help me speed up.
 
-**[Week-1]** May 23rd - May 29th  
+### [Week-1]   
+**May 23rd - May 29th**     
 By this time I will be ready with the necessary initial knowledge. As the implementation of each class is understood by then, I will be focusing on finding the common things which these two classes have. Then I will start building the basic implementation of the class `EOMMethod`. The basic implementation includes creating the class with useful attributes, its constructor and various other functions. 
 
 [24 hrs] Finding the common things and analyse on the attributes which the class `EOMMethod` should have. 
 [16 hrs] With the attributes got by now, basic implementation of class.
 [1 hr] Write a clear documentation of the week's work.
 
-**[Week-2]** May 30th - June 5th 
+###[Week-2]   
+**May 30th - June 5th**    
 By this time a basic infrastructure of the class will be created. Now I will work to analyze on time taking functions. This includes finding the slow functions which can be rewritten or modified, discussing with the mentor about the optimization of the respective functions, finding various other methods to reduce time. Here I can't specify exact time for each task but aim to complete in particular time span. Then another task of the week is to create two subclasses `KanesMethod` and `LagrangesMethod` with `EOMMethod` as superclass. This includes the basic implementation of both the subclasses(I will try to optimize the methods of both classes in parallel).
 
 [8 hrs] Profiling the current code and find the time taking functions.
@@ -87,52 +90,64 @@ By this time a basic infrastructure of the class will be created. Now I will wor
 [8 hrs] Basic implementation of both the subclasses.
 [1 hr] Write a clear documentation of the week's work.
  
-**[Week-3]** June 6th - June 12th
+###[Week-3]   
+**June 6th - June 12th**    
 This week will be mainly dedicated to complete the base class structure. As I mentioned above, the basic implementation will be implemented till this instant. Now the main work starts. The complete implementation of both the classes will be completed. I will also check for any bugs by running them in parallel.
 
 [32 hrs] Complete implementation of the two subclasses.
 [8 hrs] This is the complete time which can be dedicated to finding and fixing the bugs.
 [1 hr] Write a clear documentation of the week's work.
 
-**[Week-4]** June 13th - June 19th
+###[Week-4]   
+**June 13th - June 19th**    
 I will continue the completion of the implementation of base class and the two subclasses to this week also as I think it should need some more time, so that the output will be a neat, understandable and correct code. Though I usually write comments while writing the code, I may be wrong w.r.t the norms sympy follow. As the mid evaluations time will be getting closer, I will start writing comments wherever required.
 
 [32 hrs] Complete implementation of the two subclasses.
 [8 hrs] Time dedicated for fixing bugs and commenting.
 [1 hr] Write a clear documentation of the week's work.
   
-**[Week-5]** June 20th - June 26th
+###[Week-5]  
+**June 20th - June 26th**    
 This will be the week to submit my patch for mid evaluations. So I will complete the implementations and create a pull request by the 2nd day of the week. Then based on the guidance of mentor I will make changes to the code. Along with the code I will also submit my documentations till then so that the mentor assigned will get a clear overview of the work I have done till then easily.
 [8 hrs] To check and complete any incomplete things.
 [32 hrs] To correct the code, so that it passes all the checks and is able to merge.
 [1 hr] Write a clear documentation of the week's work.
  
-**[Week-6]** June 27th - July 3rd  
+###[Week-6]   
+**June 27th - July 3rd**     
 By this time I will be having three classes which are functioning correctly. Now I again check for speed issues. I will also have a look at Newton-Euler method to find the EOM and compare it with Kane's and Lagranges' methods. So I will have a better understanding of how the method can be implemented. This includes what are the maximum possible arguments it may take.
 
 [8 hrs] Profiling the code.
 [24 hrs] To understand the Newton-Euler method.
 
 
-**[Week-7]** July 4th - July 10th   
+###[Week-7]   
+**July 4th - July 10th**      
 
 
-**[Week-8]** July 11th - July 17th
+###[Week-8]   
+**July 11th - July 17th**   
 
 
-**[Week-9]** July 18th - July 24th  
+###[Week-9]   
+**July 18th - July 24th**     
 
 
-**[Week-10]** July 25th - July 31st  
+###[Week-10]  
+**July 25th - July 31st**     
 
 
-**[Week-11]** August 1st - August 7th   
+###[Week-11]   
+**August 1st - August 7th**     
 
 
-**[Week-12]** August 8th - August 14th
+###[Week-12]   
+**August 8th - August 14th**    
 
 
-**[Week-13]** August 15th - August 23rd
+
+###[Week-13]   
+**August 15th - August 23rd**    
  This whole week is dedicated to make a clear documentation. 20 hours will be spent to make the documentation and 5 hours will be to recheck any misspells. Once shown to mentor, I will request the mentor to have a look at it and ask for any changes. Changes will be made accordingly. And finally the deliverable and documentation will be provided or submitted on 22nd August one day prior to the deadline.
 
 
