@@ -195,7 +195,8 @@ I will continue my contribution to Sympy even after GSoC. My desire is to become
 
 #References and Related Issues
 
-<https://en.wikipedia.org/wiki/Newton%E2%80%93Euler_equations>   
+<https://en.wikipedia.org/wiki/Newton%E2%80%93Euler_equations>     
+<https://github.com/sympy/sympy/pull/7790>
 
 
 
