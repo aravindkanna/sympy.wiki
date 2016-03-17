@@ -67,7 +67,7 @@ The final output from this project would be like this. There will be a generaliz
 
 I had generated EOM for various degrees of freedom to profile the `kanes_equations()` function. I have used snakeviz for this purpose. With degrees of freedom(n) being 10, 20, 30 and 40 I have observed the following thing. The major time for the computation is being taken by `_form_frstar()` and `_form_fr()`. Now these two functions are of our interest to decrease the run time of generating EOM. As n increases the percent of run time that `_form_frstar()` takes, is increasing. So the plan is to first find the slow functions that are taking more time. Now the the time taken is more may be because, the called functions are out of `sympy.physics` package. Now observing all these functions, I will make particular decisions to decrease the run time complexity like probably a function is called more time even though it is not necessary. 
 
-### Classes
+## Classes
 
 As part of the project these are the classes I am planning on implementing.
 * EOMMethod
@@ -78,7 +78,7 @@ As part of the project these are the classes I am planning on implementing.
 We know that `KanesMethod` and `LagrangesMethod` exist already. I am thinking to implement them as new classes so that no problem arises. These two including `NewtonEulerMethod` will be the subclasses of the `EOMMethod` class. This is the basic structure of classes.
 
    
-###Motivation   
+##Motivation   
 The main motivation behind this is it gives me a large Object Oriented Programming experience. Here not only my technical but also my other qualifications like my experience in physics are also being tested. 
 
 
